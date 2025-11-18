@@ -3,3 +3,6 @@ python-docx
 PyMuPDF
 scikit-learn
 pandas
+fuzzywuzzy
+python-Levenshtein
+
