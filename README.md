@@ -68,8 +68,6 @@ ai-resume-evaluator/
 
 ```bash
 # Clone the repo
-git clone https://github.com/HenryMorganDibie/ai-resume-evaluator.git
-cd ai-resume-evaluator
 
 # Create virtual environment
 python -m venv venv
@@ -97,14 +95,3 @@ Test the app using files in the sample_data/ folder or upload your own:
 
 - Streamlit Cloud
 
-- Render
-
-- Heroku
-
-Instructions can be added in a future deployment section.
-
-## 👨‍💻 Built By
-Henry C. Dibie
-Data Scientist | Analytics & Automation | NLP & AI Products
-📎 LinkedIn
-📰 Medium
